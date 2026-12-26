@@ -1,0 +1,68 @@
+{
+  "config": {
+    "flow_title": "Auk Mini 2",
+    "step": {
+      "user": {
+        "title": "Choose an Auk Mini 2",
+        "description": "Select the Auk Mini 2 to add. If none is listed, make sure it is powered and not connected to the Auk phone app.",
+        "data": {
+          "address": "Device"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Add Auk Mini 2",
+        "description": "Do you want to set up {name}?"
+      }
+    },
+    "abort": {
+      "already_configured": "This Auk Mini 2 is already configured.",
+      "no_devices_found": "No Auk Mini 2 found. Move it closer to a Bluetooth adapter or proxy. If the garden is registered in the Auk app, remove it there first (Settings, Remove Device); the app takes the only Bluetooth slot.",
+      "not_auk": "The discovered device is not an Auk Mini 2."
+    }
+  },
+  "entity": {
+    "light": {
+      "light": {
+        "name": "Light"
+      }
+    },
+    "select": {
+      "light_mode": {
+        "name": "Light mode",
+        "state": {
+          "auto": "Schedule",
+          "full": "On",
+          "dim": "Dimmed",
+          "off": "Off"
+        }
+      },
+      "growth_mode": {
+        "name": "Growth mode",
+        "state": {
+          "herbs": "Herbs & salads",
+          "fruit": "Fruits & veggies",
+          "slow": "Slow"
+        }
+      }
+    },
+    "time": {
+      "light_on_time": {
+        "name": "Lights on at"
+      }
+    },
+    "sensor": {
+      "lights_off_at": {
+        "name": "Lights off at"
+      },
+      "next_light_off": {
+        "name": "Next lights off"
+      },
+      "firmware": {
+        "name": "Firmware"
+      },
+      "clock_drift": {
+        "name": "Clock drift"
+      }
+    }
+  }
+}
